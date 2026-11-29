@@ -66,10 +66,11 @@ function atualizarLista() {
         span.textContent = `${pessoa.nome} (${pessoa.genero === 'feminino' ? 'Amiga' : 'Amigo'})`;
         
         const removeBtn = document.createElement('button');
-        removeBtn.innerHTML = '&times;';
+        removeBtn.textContent = '×';
         removeBtn.className = 'remove-btn';
         removeBtn.onclick = () => removerAmigo(index);
         removeBtn.title = 'Remover este amigo';
+        removeBtn.setAttribute('aria-label', `Remover ${pessoa.nome}`);
         
         li.appendChild(span);
         li.appendChild(removeBtn);
@@ -88,10 +89,12 @@ function sortearAmigo() {
     const sorteado = listaAmigos[indiceAleatorio];
     const termo = sorteado.genero === 'feminino' ? 'Amiga secreta' : 'Amigo secreto';
 
-    document.getElementById('resultado').innerHTML = `
-        <p>O(a) ${termo} é:</p>
-        <p class="result-name">${sorteado.nome}</p>
-    `;
+    const legenda = document.createElement('p');
+    legenda.textContent = `O(a) ${termo} é:`;
+    const nome = document.createElement('p');
+    nome.className = 'result-name';
+    nome.textContent = sorteado.nome;
+    document.getElementById('resultado').replaceChildren(legenda, nome);
 }
 
 // Evento para adicionar com Enter
@@ -103,38 +106,3 @@ document.getElementById('amigo').addEventListener('keypress', function(e) {
 
 // Inicializa a lista vazia
 atualizarLista();
-
-// Adicione esta nova função
-function removerAmigo(index) {
-    if (confirm(`Tem certeza que deseja remover ${listaAmigos[index].nome} da lista?`)) {
-        listaAmigos.splice(index, 1);
-        atualizarLista();
-        
-        // Limpa o resultado se estiver mostrando o amigo que foi removido
-        document.getElementById('resultado').innerHTML = '';
-    }
-}
-
-// Modifique a função atualizarLista para incluir o botão de remover
-function atualizarLista() {
-    const listaElement = document.getElementById('listaAmigos');
-    listaElement.innerHTML = '';
-
-    listaAmigos.forEach((pessoa, index) => {
-        const li = document.createElement('li');
-        li.className = 'list-item';
-        
-        const span = document.createElement('span');
-        span.textContent = `${pessoa.nome} (${pessoa.genero === 'feminino' ? 'Amiga' : 'Amigo'})`;
-        
-        const removeBtn = document.createElement('button');
-        removeBtn.textContent = '×';
-        removeBtn.className = 'remove-btn';
-        removeBtn.onclick = () => removerAmigo(index);
-        removeBtn.setAttribute('aria-label', `Remover ${pessoa.nome}`);
-        
-        li.appendChild(span);
-        li.appendChild(removeBtn);
-        listaElement.appendChild(li);
-    });
-}
