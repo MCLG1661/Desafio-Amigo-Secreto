@@ -2,7 +2,7 @@
 
 <p align="center">
 <img width="450" height="277" alt="amigo-secreto" src="https://github.com/user-attachments/assets/47cf8435-976a-407f-8dbc-3550783cf765" />
-<p align="center">
+</p>
 
 *Aplicação Web para Sorteio de Amigo Secreto*
 
@@ -152,8 +152,6 @@ Também é possível utilizar uma extensão como **Live Server** durante o desen
 
 ## 📂 Estrutura do Projeto
 
-## 📂 Estrutura do Projeto
-
 ```text
 Desafio-Amigo-Secreto/
 │
@@ -164,22 +162,6 @@ Desafio-Amigo-Secreto/
 │   └── resultado-sorteio.png
 │
 ├── .nojekyll
-├── index.html
-├── style.css
-├── app.js
-└── README.md
-
-Caso seja adicionada a screenshot do projeto:
-
-```text
-Desafio-Amigo-Secreto/
-│
-├── assets/
-│   └── ...
-│
-├── images/
-│   └── amigo-secreto-preview.png
-│
 ├── index.html
 ├── style.css
 ├── app.js
