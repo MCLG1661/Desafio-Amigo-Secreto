@@ -6,12 +6,12 @@
 
 *Aplicação Web para Sorteio de Amigo Secreto*
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?logo=vercel&logoColor=white)
-![ONE](https://img.shields.io/badge/Oracle-ONE-F80000?logo=oracle&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![HTML5](docs/badges/local-1-html5.svg)
+![CSS3](docs/badges/local-2-css3.svg)
+![JavaScript](docs/badges/local-3-javascript.svg)
+![Vercel](docs/badges/local-4-vercel.svg)
+![ONE](docs/badges/local-5-one.svg)
+![Status](docs/badges/local-6-status.svg)
 
 Desenvolvida para realizar **sorteios de Amigo Secreto** de maneira simples e interativa.
 
